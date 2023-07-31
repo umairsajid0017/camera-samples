@@ -68,7 +68,7 @@ class PreviewStabilizationFragment : Fragment() {
                 Navigation.findNavController(requireActivity(), R.id.fragment_container)
 
         navController.navigate(
-                PreviewStabilizationFragmentDirections.actionPreviewStabilizationToRecordMode(
+                PreviewStabilizationFragmentDirections.actionPreviewStabilizationToEncodeApi(
                 args.cameraId, args.width, args.height, args.fps,
                 args.dynamicRange, stabilizationOn))
     }
