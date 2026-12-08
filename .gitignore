@@ -34,5 +34,8 @@ proguard-project.txt
 # Android Studio/IDEA
 *.iml
 .idea
-config.bat
 node_modules
+.env
+.env.*
+!.env.example
+/.vscode/
