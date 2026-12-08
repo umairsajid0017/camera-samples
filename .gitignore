@@ -35,7 +35,5 @@ proguard-project.txt
 *.iml
 .idea
 node_modules
-.env
-.env.*
 !.env.example
-/.vscode/
+config.bat
